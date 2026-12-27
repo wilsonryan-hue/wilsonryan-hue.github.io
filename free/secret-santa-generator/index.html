@@ -24,32 +24,32 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is this Secret Santa generator free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, completely free. There's no sign-up, no email addresses and no limit on group size."}}, {"@type": "Question", "name": "Can the organiser see who got who?", "acceptedAnswer": {"@type": "Answer", "text": "Not unless they open other people's links. The matches aren't shown on the organiser's screen; each person's link reveals only their own match. If you want to be fully hands-off, send the links without opening them."}}, {"@type": "Question", "name": "Do you store our names?", "acceptedAnswer": {"@type": "Answer", "text": "No. The draw happens in your own browser and nothing is sent to us or saved. Each person's match lives only inside their own link."}}, {"@type": "Question", "name": "Can I stop couples getting each other?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Add each pair to the \"Keep apart\" box, one pair per line, like \"Mum & Dad\"."}}, {"@type": "Question", "name": "Someone lost their link. What now?", "acceptedAnswer": {"@type": "Answer", "text": "Copy their link again from this page if it's still open. If you've closed it, run a fresh draw and send everyone new links."}}, {"@type": "Question", "name": "How much should we spend on Secret Santa?", "acceptedAnswer": {"@type": "Answer", "text": "Most UK offices go for £5 to £15, with £10 the usual middle ground. Families and friend groups often pick £20 to £30."}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.tchworks.co.uk/"}, {"@type": "ListItem", "position": 2, "name": "Free", "item": "https://www.tchworks.co.uk/free/"}, {"@type": "ListItem", "position": 3, "name": "Secret Santa generator", "item": "https://www.tchworks.co.uk/free/secret-santa-generator/"}]}</script>
 <link rel="preload" href="/css/fonts/mona-sans.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/css/tch.css"><link rel="stylesheet" href="/css/shop.css"></head>
-<body class="t-page f-shop"><header class="t-head"><a class="t-logo" href="/" aria-label="TCH home">TCH</a><nav class="t-nav" aria-label="Shop sections"><a href="/cards/">Cards</a><a href="/t-shirts/">T-shirts</a><a href="/mugs/">Mugs</a><a href="/hoodies/">Hoodies</a><a href="/shop/">Planners</a><a href="/cards/unreasonable/">Unreasonable</a></nav><form class="t-find" action="/search/" method="get" role="search"><input type="search" name="q" placeholder="Dad, golf" aria-label="Search the shop"><button type="submit">Search</button></form><a class="t-bag" href="/cards/basket/" aria-label="Card basket">Basket <b id="bcount"></b></a></header>
+<body class="t-page f-shop"><header class="t-head"><a class="t-logo" href="/" aria-label="TCH home">TCH</a><nav class="t-nav" aria-label="Shop sections"><a href="/cards/">Cards</a><a href="/shop/">Template Vault</a><a href="/t-shirts/">T-shirts</a><a href="/mugs/">Mugs</a><a href="/hoodies/">Hoodies</a><a href="/cards/unreasonable/">Unreasonable</a></nav><form class="t-find" action="/search/" method="get" role="search"><input type="search" name="q" placeholder="Dad, golf" aria-label="Search the shop"><button type="submit">Search</button></form><a class="t-bag" href="/cards/basket/" aria-label="Card basket">Basket <b id="bcount"></b></a></header>
 <main class="section"><div class="wrap ss">
 <style>
-.ss h1{font-family:var(--display);font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.15;margin:.2rem 0 .6rem;color:var(--navy)}
+.ss h1{font-family:inherit;font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.15;margin:.2rem 0 .6rem;color:var(--navy)}
 .ss .lede{font-size:1.15rem;color:var(--ink);max-width:46rem}
-.ss .card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.25rem;margin:1.2rem 0;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.ss .card{background:#fff;border:1px solid var(--line);border-radius:4px;padding:1.25rem;margin:1.2rem 0;box-shadow:0 1px 2px rgba(0,0,0,.04)}
 .ss label{display:block;font-weight:700;margin:.8rem 0 .3rem;color:var(--navy)}
 .ss .hint{font-weight:400;color:var(--muted);font-size:.95rem}
-.ss input,.ss textarea{width:100%;font:inherit;padding:.65rem .75rem;border:1px solid #cbd0d8;border-radius:10px;background:#fff;color:var(--ink)}
+.ss input,.ss textarea{width:100%;font:inherit;padding:.65rem .75rem;border:1px solid #cbd0d8;border-radius:4px;background:#fff;color:var(--ink)}
 .ss textarea{min-height:9rem;resize:vertical}
 .ss .row{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:0 1rem}
-.ss .go{margin-top:1rem;font:inherit;font-weight:800;font-size:1.1rem;border:0;border-radius:12px;padding:.85rem 1.4rem;background:var(--yellow);color:var(--navy);cursor:pointer}
+.ss .go{margin-top:1rem;font:inherit;font-weight:800;font-size:1.1rem;border:0;border-radius:4px;padding:.85rem 1.4rem;background:var(--yellow);color:var(--navy);cursor:pointer}
 .ss .go:hover{filter:brightness(.96)}
 .ss .err{color:#b42318;font-weight:700;margin-top:.6rem}
 .ss table{width:100%;border-collapse:collapse}
 .ss td{padding:.6rem .4rem;border-top:1px solid var(--line);vertical-align:middle}
 .ss td.n{font-weight:700}
-.ss .sm{font:inherit;font-size:.92rem;font-weight:700;border:1px solid var(--cobalt);background:#fff;color:var(--cobalt);border-radius:8px;padding:.4rem .7rem;cursor:pointer;margin:.15rem .2rem .15rem 0;display:inline-block}
+.ss .sm{font:inherit;font-size:15px;font-weight:700;border:1px solid var(--cobalt);background:#fff;color:var(--cobalt);border-radius:4px;padding:.4rem .7rem;cursor:pointer;margin:.15rem .2rem .15rem 0;display:inline-block}
 .ss .sm.wa{border-color:#128C7E;color:#0b6b60}
 .ss .reveal{text-align:center;padding:2rem 1rem}
-.ss .big{font-family:var(--display);font-size:clamp(2rem,7vw,3.4rem);font-weight:800;color:var(--navy);margin:.5rem 0}
-.ss .kit{background:var(--navy);color:#fff;border-radius:14px;padding:1.25rem;margin:1.5rem 0;display:flex;gap:1rem;align-items:center;flex-wrap:wrap}
-.ss .kit img{width:9rem;border-radius:10px;background:#fff}
+.ss .big{font-family:inherit;font-size:clamp(2rem,7vw,3.4rem);font-weight:800;color:var(--navy);margin:.5rem 0}
+.ss .kit{background:var(--navy);color:#fff;border-radius:4px;padding:1.25rem;margin:1.5rem 0;display:flex;gap:1rem;align-items:center;flex-wrap:wrap}
+.ss .kit img{width:9rem;border-radius:4px;background:#fff}
 .ss .kit p{margin:.3rem 0}
-.ss .kit a.buy{display:inline-block;background:var(--yellow);color:var(--navy);font-weight:800;border-radius:10px;padding:.6rem 1rem;margin-top:.4rem}
-.ss details{background:#fff;border:1px solid var(--line);border-radius:10px;padding:.8rem 1rem;margin:.5rem 0}
+.ss .kit a.buy{display:inline-block;background:var(--yellow);color:var(--navy);font-weight:800;border-radius:4px;padding:.6rem 1rem;margin-top:.4rem}
+.ss details{background:#fff;border:1px solid var(--line);border-radius:4px;padding:.8rem 1rem;margin:.5rem 0}
 .ss summary{font-weight:700;cursor:pointer;color:var(--navy)}
 .ss .muted{color:var(--muted);font-size:.95rem}
 .ss [hidden]{display:none!important}
@@ -178,29 +178,29 @@
 })();
 </script>
 </div><aside class="tch-bundle-xsell" aria-label="Christmas planner bundle" style="max-width:70rem;margin:2.5rem auto;padding:0 1rem">
- <div style="display:flex;flex-wrap:wrap;gap:1.25rem;align-items:center;background:#0D1323;color:#fff;border-radius:14px;padding:1.4rem 1.5rem;border-bottom:4px solid #FBBF24">
-  <a href="/shop/uk-christmas-2026-family-planner-bundle/?src=xsell-secret-santa-generator" style="flex:0 0 auto"><img src="/img/p/christmas-2026-bundle/1.webp" alt="Pages from the UK Christmas 2026 Family Planner Bundle" width="150" loading="lazy" style="display:block;border-radius:8px;background:#fff"></a>
+ <div style="display:flex;flex-wrap:wrap;gap:1.25rem;align-items:center;background:#0D1323;color:#fff;border-radius:4px;padding:1.4rem 1.5rem;border-bottom:4px solid #FBBF24">
+  <a href="/shop/uk-christmas-2026-family-planner-bundle/?src=xsell-secret-santa-generator" style="flex:0 0 auto"><img src="/img/p/christmas-2026-bundle/1.webp" alt="Pages from the UK Christmas 2026 Family Planner Bundle" width="150" loading="lazy" style="display:block;border-radius:4px;background:#fff"></a>
   <div style="flex:1 1 18rem;min-width:0">
-   <p style="margin:0;font-size:.75rem;letter-spacing:.22em;text-transform:uppercase;color:#FBBF24;font-weight:700">Christmas 2026 bundle · £5.99</p>
+   <p style="margin:0;font-size:15px;letter-spacing:0;text-transform:none;color:#FBBF24;font-weight:700">Christmas 2026 bundle · £5.99</p>
    <p style="margin:.35rem 0 .4rem;font-size:1.3rem;font-weight:800;line-height:1.2;color:#fff">Secret Santa drawn. Now plan your own gift list and budget.</p>
    <p style="margin:0 0 .9rem;color:#cbd5e1;font-size:.98rem">Five A4 planners (budget and gifts, dinner countdown, kids' advent calendar, word search and colouring, New Year goals) plus five bonus printables. £13.95 bought singly, £5.99 together. Instant PDF download, print at home.</p>
-   <a href="/shop/uk-christmas-2026-family-planner-bundle/?src=xsell-secret-santa-generator" style="display:inline-block;background:#FBBF24;color:#0D1323;font-weight:800;padding:.65rem 1.1rem;border-radius:10px;text-decoration:none">See what's inside</a>
+   <a href="/shop/uk-christmas-2026-family-planner-bundle/?src=xsell-secret-santa-generator" style="display:inline-block;background:#FBBF24;color:#0D1323;font-weight:800;padding:.65rem 1.1rem;border-radius:4px;text-decoration:none">See what's inside</a>
   </div>
  </div>
 </aside>
 <!-- tch-wa-share -->
 <aside class="tch-wa-share" aria-label="Share this page" style="max-width:70rem;margin:1.5rem auto;padding:0 1rem">
- <div style="display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;justify-content:space-between;border:2px solid #25D366;border-radius:14px;padding:1rem 1.25rem;background:#F0FDF4">
+ <div style="display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;justify-content:space-between;border:2px solid #25D366;border-radius:4px;padding:1rem 1.25rem;background:#F0FDF4">
   <p style="margin:0;font-weight:700;color:#0D1323;flex:1 1 16rem">Sorting Christmas with family or friends? Send this to the group chat.</p>
   <div style="display:flex;gap:.5rem;flex-wrap:wrap">
-   <a href="https://wa.me/?text=Doing%20Secret%20Santa%20this%20year%3F%20This%20draws%20the%20names%20for%20us%2C%20free%2C%20and%20nobody%20gets%20themselves%3A%20https%3A//www.tchworks.co.uk/free/secret-santa-generator/%3Fsrc%3Dwhatsapp" target="_blank" rel="noopener" data-src="whatsapp" style="display:inline-block;background:#25D366;color:#06281a;font-weight:800;padding:.6rem 1rem;border-radius:10px;text-decoration:none">Send on WhatsApp</a>
-   <button type="button" class="tch-wa-copy" data-url="https://www.tchworks.co.uk/free/secret-santa-generator/?src=copylink" style="background:#fff;border:2px solid #0D1323;color:#0D1323;font-weight:700;padding:.5rem .9rem;border-radius:10px;cursor:pointer">Copy link</button>
+   <a href="https://wa.me/?text=Doing%20Secret%20Santa%20this%20year%3F%20This%20draws%20the%20names%20for%20us%2C%20free%2C%20and%20nobody%20gets%20themselves%3A%20https%3A//www.tchworks.co.uk/free/secret-santa-generator/%3Fsrc%3Dwhatsapp" target="_blank" rel="noopener" data-src="whatsapp" style="display:inline-block;background:#25D366;color:#06281a;font-weight:800;padding:.6rem 1rem;border-radius:4px;text-decoration:none">Send on WhatsApp</a>
+   <button type="button" class="tch-wa-copy" data-url="https://www.tchworks.co.uk/free/secret-santa-generator/?src=copylink" style="background:#fff;border:2px solid #0D1323;color:#0D1323;font-weight:700;padding:.5rem .9rem;border-radius:4px;cursor:pointer">Copy link</button>
   </div>
  </div>
 </aside>
 <script>document.querySelectorAll('.tch-wa-copy').forEach(function(b){b.addEventListener('click',function(){var u=b.getAttribute('data-url');if(navigator.share){navigator.share({url:u}).catch(function(){});return;}if(navigator.clipboard){navigator.clipboard.writeText(u).then(function(){b.textContent='Link copied';});}else{prompt('Copy this link',u);}});});</script>
 
-</main><footer class="t-foot"><div><a class="t-logo" href="/" aria-label="TCH home">TCH</a><p>&copy; 2026 TCH. Run by Ryan Wilson, England and Wales. <a href="mailto:hello@tchworks.co.uk">hello@tchworks.co.uk</a></p></div><div><b>Shop</b><a href="/cards/">Cards</a><a href="/t-shirts/">T-shirts</a><a href="/hoodies/">Hoodies</a><a href="/sweatshirts/">Sweatshirts</a><a href="/mugs/">Mugs</a><a href="/personalised/">Personalised</a><a href="/shop/">Planners</a></div><div><b>Ideas</b><a href="/free/">Free templates</a><a href="/gifts/">Gift ideas</a><a href="/guides/">Guides</a><a href="/compare/">Compare card shops</a></div><div><b>Help</b><a href="/contact.html">Contact</a><a href="/daily/">Daily tips</a><a href="/refund.html">Refunds</a><a href="/terms.html">Terms</a><a href="/privacy.html">Privacy</a></div><p class="t-note">One-off payments through Stripe. Files are emailed to you. No subscription. Faulty file? We’ll fix or refund it under the Consumer Rights Act 2015. Because these are digital files, you agree to waive the 14-day cancellation period once we email them to you after you buy.</p></footer>
+</main><footer class="t-foot"><div><a class="t-logo" href="/" aria-label="TCH home">TCH</a><p>&copy; 2026 TCH. Run by Ryan Wilson, England and Wales. <a href="mailto:hello@tchworks.co.uk">hello@tchworks.co.uk</a></p></div><div><b>Shop</b><a href="/cards/">Cards</a><a href="/t-shirts/">T-shirts</a><a href="/hoodies/">Hoodies</a><a href="/sweatshirts/">Sweatshirts</a><a href="/mugs/">Mugs</a><a href="/personalised/">Personalised</a><a href="/shop/">Template Vault</a></div><div><b>Ideas</b><a href="/free/">Free templates</a><a href="/gifts/">Gift ideas</a><a href="/guides/">Guides</a><a href="/compare/">Compare card shops</a></div><div><b>Help</b><a href="/contact.html">Contact</a><a href="/daily/">Daily tips</a><a href="/refund.html">Refunds</a><a href="/terms.html">Terms</a><a href="/privacy.html">Privacy</a></div><p class="t-note">One-off payments through Stripe. Files are emailed to you. No subscription. Faulty file? We’ll fix or refund it under the Consumer Rights Act 2015. Because these are digital files, you agree to waive the 14-day cancellation period once we email them to you after you buy.</p></footer>
 
 <script src="/js/buyclick.js" defer></script>
 </body>

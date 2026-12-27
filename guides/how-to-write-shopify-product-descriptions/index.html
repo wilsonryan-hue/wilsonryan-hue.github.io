@@ -18,27 +18,27 @@
 
 <style>
 .tiers{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1rem;margin:1.25rem 0}
-.tier{background:#fff;border:1px solid var(--line);border-radius:12px;padding:1.25rem;display:flex;flex-direction:column}
+.tier{background:#fff;border:1px solid var(--line);border-radius:4px;padding:1.25rem;display:flex;flex-direction:column}
 .tier.best{border:2px solid var(--cobalt)}
-.tier h3{margin:.2rem 0;font-family:var(--display)}
+.tier h3{margin:.2rem 0;font-family:inherit}
 .tier .amt{font-size:2rem;font-weight:800;color:var(--navy);margin:.25rem 0}
 .tier ul{padding-left:1.1rem;margin:.5rem 0 1rem;flex:1}
 .tier .btn{text-align:center}
 .ba{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1rem 0}
-.ba figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:10px;padding:.5rem}
-.ba figcaption{font-size:.9rem;color:var(--muted);padding:.4rem .2rem 0}
+.ba figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:4px;padding:.5rem}
+.ba figcaption{font-size:15px;color:var(--muted);padding:.4rem .2rem 0}
 .faq dt{font-weight:700;margin-top:1rem} .faq dd{margin:.25rem 0 0}
 @media (max-width:640px){.ba{grid-template-columns:1fr}}
-.sample{background:#fff;border:1px solid var(--line);border-radius:10px;padding:1rem 1.1rem}
-.sample h4{margin:.1rem 0 .5rem;font-family:var(--display)}
-.sample .meta{font-size:.85rem;color:var(--muted);border-top:1px dashed var(--line);padding-top:.5rem;margin-top:.75rem}
+.sample{background:#fff;border:1px solid var(--line);border-radius:4px;padding:1rem 1.1rem}
+.sample h4{margin:.1rem 0 .5rem;font-family:inherit}
+.sample .meta{font-size:15px;color:var(--muted);border-top:1px dashed var(--line);padding-top:.5rem;margin-top:.75rem}
 
 .ex del{color:#b42318} .ex ins{color:#067647;text-decoration:none;font-weight:600}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How to write Shopify product descriptions that sell (UK examples)", "author": {"@type": "Organization", "name": "TCH"}, "datePublished": "2026-10-23", "mainEntityOfPage": "https://www.tchworks.co.uk/guides/how-to-write-shopify-product-descriptions/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How long should a Shopify product description be?", "acceptedAnswer": {"@type": "Answer", "text": "Long enough to answer the questions a buyer would ask in a shop: usually 80 to 200 words, with a short opening line, a few scannable bullets and the practical details. Simple, cheap items need less; expensive or technical items need more."}}, {"@type": "Question", "name": "Where do I add the SEO title and meta description in Shopify?", "acceptedAnswer": {"@type": "Answer", "text": "Open the product in your Shopify admin and scroll to the search engine listing section at the bottom. Click edit to change the page title, meta description and URL handle. If you leave them blank, Shopify uses the product title and the start of the description."}}, {"@type": "Question", "name": "Can I copy the manufacturer description?", "acceptedAnswer": {"@type": "Answer", "text": "You can, but the same text is then on every other shop selling that product, so Google has no reason to show yours first and buyers see nothing new. Rewriting it in your own words, with your own details, usually does better."}}, {"@type": "Question", "name": "How do I update lots of product descriptions at once?", "acceptedAnswer": {"@type": "Answer", "text": "Export your products as a CSV from the Products page, edit the Body (HTML), SEO Title and SEO Description columns in a spreadsheet, then import the file again and tick the option to overwrite existing products with the same handle. Test with a few products first."}}, {"@type": "Question", "name": "Should I use AI to write my descriptions?", "acceptedAnswer": {"@type": "Answer", "text": "It can help with a first draft, but read every line. Generic AI text tends to sound the same as everyone else and can get sizes, materials or care details wrong, which leads to returns."}}]}</script>
 <link rel="preload" href="/css/fonts/mona-sans.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/css/tch.css"><link rel="stylesheet" href="/css/shop.css"></head>
-<body class="t-page f-shop"><header class="t-head"><a class="t-logo" href="/" aria-label="TCH home">TCH</a><nav class="t-nav" aria-label="Shop sections"><a href="/cards/">Cards</a><a href="/t-shirts/">T-shirts</a><a href="/mugs/">Mugs</a><a href="/hoodies/">Hoodies</a><a href="/shop/">Planners</a><a href="/cards/unreasonable/">Unreasonable</a></nav><form class="t-find" action="/search/" method="get" role="search"><input type="search" name="q" placeholder="Dad, golf" aria-label="Search the shop"><button type="submit">Search</button></form><a class="t-bag" href="/cards/basket/" aria-label="Card basket">Basket <b id="bcount"></b></a></header>
+<body class="t-page f-shop"><header class="t-head"><a class="t-logo" href="/" aria-label="TCH home">TCH</a><nav class="t-nav" aria-label="Shop sections"><a href="/cards/">Cards</a><a href="/shop/">Template Vault</a><a href="/t-shirts/">T-shirts</a><a href="/mugs/">Mugs</a><a href="/hoodies/">Hoodies</a><a href="/cards/unreasonable/">Unreasonable</a></nav><form class="t-find" action="/search/" method="get" role="search"><input type="search" name="q" placeholder="Dad, golf" aria-label="Search the shop"><button type="submit">Search</button></form><a class="t-bag" href="/cards/basket/" aria-label="Card basket">Basket <b id="bcount"></b></a></header>
 <main class="section"><div class="wrap">
 <p class="kicker">Guide · Product descriptions</p>
 <h1 class="page-h1">How to write Shopify product descriptions that sell (UK)</h1>
@@ -59,8 +59,8 @@
 <p>Running the shop side too? The <a href="/shop/small-business-admin-pack/?src=guide-desc-shopify">Small Business Admin Pack</a> (£9.99) has a quote, an invoice with VAT, a job tracker, expenses and a client list, plus an invoice tracker and chase letters.</p>
 <h2>Got a store full of thin or copied descriptions?</h2><p>Send us your product export or a list of links. We write a fresh description, SEO title and meta description for each product in plain British English, and send back a spreadsheet ready to import into Shopify. <b>10 products for £20</b> or <b>25 products for £45</b>, paid by a one-off card payment, with one round of changes included.</p>
 <p style="margin-top:1.25rem"><a class="btn btn-yellow" href="/services/product-descriptions/?src=guide-shopify-descriptions">Get your Shopify descriptions written · from £20</a></p>
-<p class="meta" style="color:var(--muted);font-size:.9rem;margin-top:2rem">Written by TCH, Harlow, Essex, October 2026.</p>
+<p class="meta" style="color:var(--muted);font-size:15px;margin-top:2rem">Written by TCH, Harlow, Essex, October 2026.</p>
 </div></main>
-<footer class="t-foot"><div><a class="t-logo" href="/" aria-label="TCH home">TCH</a><p>&copy; 2026 TCH. Run by Ryan Wilson, England and Wales. <a href="mailto:hello@tchworks.co.uk">hello@tchworks.co.uk</a></p></div><div><b>Shop</b><a href="/cards/">Cards</a><a href="/t-shirts/">T-shirts</a><a href="/hoodies/">Hoodies</a><a href="/sweatshirts/">Sweatshirts</a><a href="/mugs/">Mugs</a><a href="/personalised/">Personalised</a><a href="/shop/">Planners</a></div><div><b>Ideas</b><a href="/free/">Free templates</a><a href="/gifts/">Gift ideas</a><a href="/guides/">Guides</a><a href="/compare/">Compare card shops</a></div><div><b>Help</b><a href="/contact.html">Contact</a><a href="/daily/">Daily tips</a><a href="/refund.html">Refunds</a><a href="/terms.html">Terms</a><a href="/privacy.html">Privacy</a></div><p class="t-note">One-off payments through Stripe. Files are emailed to you. No subscription. Faulty file? We’ll fix or refund it under the Consumer Rights Act 2015. Because these are digital files, you agree to waive the 14-day cancellation period once we email them to you after you buy.</p></footer>
+<footer class="t-foot"><div><a class="t-logo" href="/" aria-label="TCH home">TCH</a><p>&copy; 2026 TCH. Run by Ryan Wilson, England and Wales. <a href="mailto:hello@tchworks.co.uk">hello@tchworks.co.uk</a></p></div><div><b>Shop</b><a href="/cards/">Cards</a><a href="/t-shirts/">T-shirts</a><a href="/hoodies/">Hoodies</a><a href="/sweatshirts/">Sweatshirts</a><a href="/mugs/">Mugs</a><a href="/personalised/">Personalised</a><a href="/shop/">Template Vault</a></div><div><b>Ideas</b><a href="/free/">Free templates</a><a href="/gifts/">Gift ideas</a><a href="/guides/">Guides</a><a href="/compare/">Compare card shops</a></div><div><b>Help</b><a href="/contact.html">Contact</a><a href="/daily/">Daily tips</a><a href="/refund.html">Refunds</a><a href="/terms.html">Terms</a><a href="/privacy.html">Privacy</a></div><p class="t-note">One-off payments through Stripe. Files are emailed to you. No subscription. Faulty file? We’ll fix or refund it under the Consumer Rights Act 2015. Because these are digital files, you agree to waive the 14-day cancellation period once we email them to you after you buy.</p></footer>
 </body>
 </html>

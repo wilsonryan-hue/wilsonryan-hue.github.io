@@ -18,27 +18,27 @@
 
 <style>
 .tiers{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1rem;margin:1.25rem 0}
-.tier{background:#fff;border:1px solid var(--line);border-radius:12px;padding:1.25rem;display:flex;flex-direction:column}
+.tier{background:#fff;border:1px solid var(--line);border-radius:4px;padding:1.25rem;display:flex;flex-direction:column}
 .tier.best{border:2px solid var(--cobalt)}
-.tier h3{margin:.2rem 0;font-family:var(--display)}
+.tier h3{margin:.2rem 0;font-family:inherit}
 .tier .amt{font-size:2rem;font-weight:800;color:var(--navy);margin:.25rem 0}
 .tier ul{padding-left:1.1rem;margin:.5rem 0 1rem;flex:1}
 .tier .btn{text-align:center}
 .ba{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1rem 0}
-.ba figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:10px;padding:.5rem}
-.ba figcaption{font-size:.9rem;color:var(--muted);padding:.4rem .2rem 0}
+.ba figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:4px;padding:.5rem}
+.ba figcaption{font-size:15px;color:var(--muted);padding:.4rem .2rem 0}
 .faq dt{font-weight:700;margin-top:1rem} .faq dd{margin:.25rem 0 0}
 @media (max-width:640px){.ba{grid-template-columns:1fr}}
-.sample{background:#fff;border:1px solid var(--line);border-radius:10px;padding:1rem 1.1rem}
-.sample h4{margin:.1rem 0 .5rem;font-family:var(--display)}
-.sample .meta{font-size:.85rem;color:var(--muted);border-top:1px dashed var(--line);padding-top:.5rem;margin-top:.75rem}
+.sample{background:#fff;border:1px solid var(--line);border-radius:4px;padding:1rem 1.1rem}
+.sample h4{margin:.1rem 0 .5rem;font-family:inherit}
+.sample .meta{font-size:15px;color:var(--muted);border-top:1px dashed var(--line);padding-top:.5rem;margin-top:.75rem}
 
 .ex del{color:#b42318} .ex ins{color:#067647;text-decoration:none;font-weight:600}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How to write Christmas product descriptions that sell (UK shops)", "author": {"@type": "Organization", "name": "TCH"}, "datePublished": "2026-10-23", "mainEntityOfPage": "https://www.tchworks.co.uk/guides/how-to-write-christmas-product-descriptions/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Should I rewrite all my product descriptions for Christmas?", "acceptedAnswer": {"@type": "Answer", "text": "No. Start with your 10 to 25 best sellers and anything that makes a good gift. Those pages get most of the December traffic, so a few hours there pays back more than touching every product."}}, {"@type": "Question", "name": "Should I put \"Christmas\" in the product title?", "acceptedAnswer": {"@type": "Answer", "text": "Only where it is true and useful, for example \"gift for dad\" or \"stocking filler\". Keep the main product name first so the page still makes sense in January, and use the description and meta description for the seasonal angle."}}, {"@type": "Question", "name": "Where should delivery dates go?", "acceptedAnswer": {"@type": "Answer", "text": "Put a short \"order by\" line near the top of the description or next to the price, using your carrier's real last posting dates, and update or remove it once the date has passed."}}, {"@type": "Question", "name": "How long should a Christmas product description be?", "acceptedAnswer": {"@type": "Answer", "text": "Around 60 to 120 words plus 4 to 6 bullet points is plenty for most shop products. Gift buyers skim, so lead with who it is for and why it makes a good present."}}, {"@type": "Question", "name": "Can I reuse the supplier's description?", "acceptedAnswer": {"@type": "Answer", "text": "You can use their facts (sizes, materials, care), but rewrite the wording. Copied supplier text appears on many other sites, which gives search engines no reason to show your page first."}}]}</script>
 <link rel="preload" href="/css/fonts/mona-sans.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/css/tch.css"><link rel="stylesheet" href="/css/shop.css"></head>
-<body class="t-page f-shop"><header class="t-head"><a class="t-logo" href="/" aria-label="TCH home">TCH</a><nav class="t-nav" aria-label="Shop sections"><a href="/cards/">Cards</a><a href="/t-shirts/">T-shirts</a><a href="/mugs/">Mugs</a><a href="/hoodies/">Hoodies</a><a href="/shop/">Planners</a><a href="/cards/unreasonable/">Unreasonable</a></nav><form class="t-find" action="/search/" method="get" role="search"><input type="search" name="q" placeholder="Dad, golf" aria-label="Search the shop"><button type="submit">Search</button></form><a class="t-bag" href="/cards/basket/" aria-label="Card basket">Basket <b id="bcount"></b></a></header>
+<body class="t-page f-shop"><header class="t-head"><a class="t-logo" href="/" aria-label="TCH home">TCH</a><nav class="t-nav" aria-label="Shop sections"><a href="/cards/">Cards</a><a href="/shop/">Template Vault</a><a href="/t-shirts/">T-shirts</a><a href="/mugs/">Mugs</a><a href="/hoodies/">Hoodies</a><a href="/cards/unreasonable/">Unreasonable</a></nav><form class="t-find" action="/search/" method="get" role="search"><input type="search" name="q" placeholder="Dad, golf" aria-label="Search the shop"><button type="submit">Search</button></form><a class="t-bag" href="/cards/basket/" aria-label="Card basket">Basket <b id="bcount"></b></a></header>
 <main class="section"><div class="wrap">
 <p class="kicker">Guide · Selling online</p>
 <h1 class="page-h1">How to write Christmas product descriptions that sell</h1>
@@ -60,8 +60,8 @@
 <p>Running the shop side too? The <a href="/shop/small-business-admin-pack/?src=guide-desc-xmas">Small Business Admin Pack</a> (£9.99) has a quote, an invoice with VAT, a job tracker, expenses and a client list, plus an invoice tracker and chase letters.</p>
 <h2>Want your Christmas range rewritten for you?</h2><p>Send us a product export or a list of links. We rewrite each product with a gift-led opening, clear bullet specs, an SEO title and meta description, in one consistent voice, and send it back in a spreadsheet you can paste straight into Shopify, Etsy, eBay, Amazon, WooCommerce or Wix. <b>£20</b> for 10 products (2 working days) or <b>£45</b> for 25 (3 working days), with one round of changes, paid by a one-off card payment.</p>
 <p style="margin-top:1.25rem"><a class="btn btn-yellow" href="/services/product-descriptions/?src=guide-xmas-product-desc">Get 10 products rewritten · £20</a></p>
-<p class="meta" style="color:var(--muted);font-size:.9rem;margin-top:2rem">Written by TCH, Harlow, Essex, October 2026.</p>
+<p class="meta" style="color:var(--muted);font-size:15px;margin-top:2rem">Written by TCH, Harlow, Essex, October 2026.</p>
 </div></main>
-<footer class="t-foot"><div><a class="t-logo" href="/" aria-label="TCH home">TCH</a><p>&copy; 2026 TCH. Run by Ryan Wilson, England and Wales. <a href="mailto:hello@tchworks.co.uk">hello@tchworks.co.uk</a></p></div><div><b>Shop</b><a href="/cards/">Cards</a><a href="/t-shirts/">T-shirts</a><a href="/hoodies/">Hoodies</a><a href="/sweatshirts/">Sweatshirts</a><a href="/mugs/">Mugs</a><a href="/personalised/">Personalised</a><a href="/shop/">Planners</a></div><div><b>Ideas</b><a href="/free/">Free templates</a><a href="/gifts/">Gift ideas</a><a href="/guides/">Guides</a><a href="/compare/">Compare card shops</a></div><div><b>Help</b><a href="/contact.html">Contact</a><a href="/daily/">Daily tips</a><a href="/refund.html">Refunds</a><a href="/terms.html">Terms</a><a href="/privacy.html">Privacy</a></div><p class="t-note">One-off payments through Stripe. Files are emailed to you. No subscription. Faulty file? We’ll fix or refund it under the Consumer Rights Act 2015. Because these are digital files, you agree to waive the 14-day cancellation period once we email them to you after you buy.</p></footer>
+<footer class="t-foot"><div><a class="t-logo" href="/" aria-label="TCH home">TCH</a><p>&copy; 2026 TCH. Run by Ryan Wilson, England and Wales. <a href="mailto:hello@tchworks.co.uk">hello@tchworks.co.uk</a></p></div><div><b>Shop</b><a href="/cards/">Cards</a><a href="/t-shirts/">T-shirts</a><a href="/hoodies/">Hoodies</a><a href="/sweatshirts/">Sweatshirts</a><a href="/mugs/">Mugs</a><a href="/personalised/">Personalised</a><a href="/shop/">Template Vault</a></div><div><b>Ideas</b><a href="/free/">Free templates</a><a href="/gifts/">Gift ideas</a><a href="/guides/">Guides</a><a href="/compare/">Compare card shops</a></div><div><b>Help</b><a href="/contact.html">Contact</a><a href="/daily/">Daily tips</a><a href="/refund.html">Refunds</a><a href="/terms.html">Terms</a><a href="/privacy.html">Privacy</a></div><p class="t-note">One-off payments through Stripe. Files are emailed to you. No subscription. Faulty file? We’ll fix or refund it under the Consumer Rights Act 2015. Because these are digital files, you agree to waive the 14-day cancellation period once we email them to you after you buy.</p></footer>
 </body>
 </html>

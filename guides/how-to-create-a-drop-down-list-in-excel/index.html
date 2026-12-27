@@ -18,27 +18,27 @@
 
 <style>
 .tiers{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1rem;margin:1.25rem 0}
-.tier{background:#fff;border:1px solid var(--line);border-radius:12px;padding:1.25rem;display:flex;flex-direction:column}
+.tier{background:#fff;border:1px solid var(--line);border-radius:4px;padding:1.25rem;display:flex;flex-direction:column}
 .tier.best{border:2px solid var(--cobalt)}
-.tier h3{margin:.2rem 0;font-family:var(--display)}
+.tier h3{margin:.2rem 0;font-family:inherit}
 .tier .amt{font-size:2rem;font-weight:800;color:var(--navy);margin:.25rem 0}
 .tier ul{padding-left:1.1rem;margin:.5rem 0 1rem;flex:1}
 .tier .btn{text-align:center}
 .ba{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1rem 0}
-.ba figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:10px;padding:.5rem}
-.ba figcaption{font-size:.9rem;color:var(--muted);padding:.4rem .2rem 0}
+.ba figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:4px;padding:.5rem}
+.ba figcaption{font-size:15px;color:var(--muted);padding:.4rem .2rem 0}
 .faq dt{font-weight:700;margin-top:1rem} .faq dd{margin:.25rem 0 0}
 @media (max-width:640px){.ba{grid-template-columns:1fr}}
-.sample{background:#fff;border:1px solid var(--line);border-radius:10px;padding:1rem 1.1rem}
-.sample h4{margin:.1rem 0 .5rem;font-family:var(--display)}
-.sample .meta{font-size:.85rem;color:var(--muted);border-top:1px dashed var(--line);padding-top:.5rem;margin-top:.75rem}
+.sample{background:#fff;border:1px solid var(--line);border-radius:4px;padding:1rem 1.1rem}
+.sample h4{margin:.1rem 0 .5rem;font-family:inherit}
+.sample .meta{font-size:15px;color:var(--muted);border-top:1px dashed var(--line);padding-top:.5rem;margin-top:.75rem}
 
 .ex del{color:#b42318} .ex ins{color:#067647;text-decoration:none;font-weight:600}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How to create a drop-down list in Excel and Google Sheets", "author": {"@type": "Organization", "name": "TCH"}, "datePublished": "2026-10-23", "mainEntityOfPage": "https://www.tchworks.co.uk/guides/how-to-create-a-drop-down-list-in-excel/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I add a drop-down list in Excel?", "acceptedAnswer": {"@type": "Answer", "text": "Select the cells, go to Data, then Data Validation. Under Allow choose List, then type your options separated by commas or select a range that holds them, and press OK."}}, {"@type": "Question", "name": "How do I add a drop-down list in Google Sheets?", "acceptedAnswer": {"@type": "Answer", "text": "Select the cells, then choose Insert, then Dropdown. Type each option in the panel on the right, or choose Dropdown (from a range) to point it at a list of cells, and click Done."}}, {"@type": "Question", "name": "How do I make a drop-down list that updates automatically?", "acceptedAnswer": {"@type": "Answer", "text": "Keep the options in an Excel Table (Insert, then Table) and point the list at that column, or use a named range that covers the Table column. New items added to the bottom of the Table then appear in the drop-down."}}, {"@type": "Question", "name": "How do I edit or remove a drop-down list?", "acceptedAnswer": {"@type": "Answer", "text": "In Excel, select the cells and open Data Validation again: change the Source, or click Clear All to remove it. In Google Sheets, select the cells, open Data, then Data validation, and edit or delete the rule."}}, {"@type": "Question", "name": "Why is my drop-down list not showing?", "acceptedAnswer": {"@type": "Answer", "text": "Check that In-cell dropdown is ticked in Data Validation, that the sheet is not protected against editing those cells, and that the source range has no blank first cell. In shared workbooks the arrow only shows when the cell is selected."}}]}</script>
 <link rel="preload" href="/css/fonts/mona-sans.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/css/tch.css"><link rel="stylesheet" href="/css/shop.css"></head>
-<body class="t-page f-shop"><header class="t-head"><a class="t-logo" href="/" aria-label="TCH home">TCH</a><nav class="t-nav" aria-label="Shop sections"><a href="/cards/">Cards</a><a href="/t-shirts/">T-shirts</a><a href="/mugs/">Mugs</a><a href="/hoodies/">Hoodies</a><a href="/shop/">Planners</a><a href="/cards/unreasonable/">Unreasonable</a></nav><form class="t-find" action="/search/" method="get" role="search"><input type="search" name="q" placeholder="Dad, golf" aria-label="Search the shop"><button type="submit">Search</button></form><a class="t-bag" href="/cards/basket/" aria-label="Card basket">Basket <b id="bcount"></b></a></header>
+<body class="t-page f-shop"><header class="t-head"><a class="t-logo" href="/" aria-label="TCH home">TCH</a><nav class="t-nav" aria-label="Shop sections"><a href="/cards/">Cards</a><a href="/shop/">Template Vault</a><a href="/t-shirts/">T-shirts</a><a href="/mugs/">Mugs</a><a href="/hoodies/">Hoodies</a><a href="/cards/unreasonable/">Unreasonable</a></nav><form class="t-find" action="/search/" method="get" role="search"><input type="search" name="q" placeholder="Dad, golf" aria-label="Search the shop"><button type="submit">Search</button></form><a class="t-bag" href="/cards/basket/" aria-label="Card basket">Basket <b id="bcount"></b></a></header>
 <main class="section"><div class="wrap">
 <p class="kicker">Guide · Spreadsheets</p>
 <h1 class="page-h1">How to create a drop-down list in Excel and Google Sheets</h1>
@@ -57,8 +57,8 @@
 <p style="margin:1rem 0"><a class="btn btn-yellow" href="https://tchworks.gumroad.com/l/spreadsheet-cleanup-toolkit?utm_source=tchworks&amp;utm_campaign=guide-sheet-tpl-how-to-create-a-drop-down-list-in-excel" rel="noopener">Get the Spreadsheet Toolkit · £3.99</a></p>
 <h2>Want your spreadsheet tidied and set up for you?</h2><p>Send us your file and tell us which columns should only allow set answers. We clean up the existing entries so they match, add the drop-downs (including linked ones), remove duplicates and send the tidy Excel or Google Sheets file back by email. Up to 500 rows is <b>£15</b> and up to 10,000 rows is <b>£60</b>, paid by a one-off card payment, with changes included.</p>
 <p style="margin-top:1.25rem"><a class="btn btn-yellow" href="/services/spreadsheet-clean-up/?src=guide-dropdown-list">Get your spreadsheet sorted · from £15</a></p>
-<p class="meta" style="color:var(--muted);font-size:.9rem;margin-top:2rem">Written by TCH, Harlow, Essex, October 2026.</p>
+<p class="meta" style="color:var(--muted);font-size:15px;margin-top:2rem">Written by TCH, Harlow, Essex, October 2026.</p>
 </div></main>
-<footer class="t-foot"><div><a class="t-logo" href="/" aria-label="TCH home">TCH</a><p>&copy; 2026 TCH. Run by Ryan Wilson, England and Wales. <a href="mailto:hello@tchworks.co.uk">hello@tchworks.co.uk</a></p></div><div><b>Shop</b><a href="/cards/">Cards</a><a href="/t-shirts/">T-shirts</a><a href="/hoodies/">Hoodies</a><a href="/sweatshirts/">Sweatshirts</a><a href="/mugs/">Mugs</a><a href="/personalised/">Personalised</a><a href="/shop/">Planners</a></div><div><b>Ideas</b><a href="/free/">Free templates</a><a href="/gifts/">Gift ideas</a><a href="/guides/">Guides</a><a href="/compare/">Compare card shops</a></div><div><b>Help</b><a href="/contact.html">Contact</a><a href="/daily/">Daily tips</a><a href="/refund.html">Refunds</a><a href="/terms.html">Terms</a><a href="/privacy.html">Privacy</a></div><p class="t-note">One-off payments through Stripe. Files are emailed to you. No subscription. Faulty file? We’ll fix or refund it under the Consumer Rights Act 2015. Because these are digital files, you agree to waive the 14-day cancellation period once we email them to you after you buy.</p></footer>
+<footer class="t-foot"><div><a class="t-logo" href="/" aria-label="TCH home">TCH</a><p>&copy; 2026 TCH. Run by Ryan Wilson, England and Wales. <a href="mailto:hello@tchworks.co.uk">hello@tchworks.co.uk</a></p></div><div><b>Shop</b><a href="/cards/">Cards</a><a href="/t-shirts/">T-shirts</a><a href="/hoodies/">Hoodies</a><a href="/sweatshirts/">Sweatshirts</a><a href="/mugs/">Mugs</a><a href="/personalised/">Personalised</a><a href="/shop/">Template Vault</a></div><div><b>Ideas</b><a href="/free/">Free templates</a><a href="/gifts/">Gift ideas</a><a href="/guides/">Guides</a><a href="/compare/">Compare card shops</a></div><div><b>Help</b><a href="/contact.html">Contact</a><a href="/daily/">Daily tips</a><a href="/refund.html">Refunds</a><a href="/terms.html">Terms</a><a href="/privacy.html">Privacy</a></div><p class="t-note">One-off payments through Stripe. Files are emailed to you. No subscription. Faulty file? We’ll fix or refund it under the Consumer Rights Act 2015. Because these are digital files, you agree to waive the 14-day cancellation period once we email them to you after you buy.</p></footer>
 </body>
 </html>

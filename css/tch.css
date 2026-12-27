@@ -29,3 +29,4 @@
 @media(prefers-reduced-motion:reduce){.t-page *{transition:none!important;animation:none!important}}
 .t-note{grid-column:1/-1;max-width:none!important;border-top:1px solid var(--line);padding-top:20px;font-size:15px}
 .t-bag b:empty{display:none}
+.t-logo{padding:10px .1em 10px 0}.t-page button,.t-page input,.t-page select,.t-page textarea{font-family:inherit}

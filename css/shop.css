@@ -559,6 +559,8 @@ body.t-page{background:#fff;color:var(--ink);font-size:17px}
 .t-page .mock-note,.t-page .fcount,.t-page .count{color:var(--mute)}
 .t-page table{max-width:100%}
 @media(max-width:700px){.t-page main{overflow-wrap:break-word}.t-page main table{display:block;overflow-x:auto}}
+.t-page main summary{padding-block:6px}.t-page .note,.t-page .note a,.t-page figcaption,.t-page .gal-note,.t-page .badge,.t-page .mcount,.t-page .mfilters label,.t-page .tch-bundle-xsell,.t-page .tch-bundle-xsell p,.t-page .article-meta,.t-page .hint{font-size:15px}
+.t-page .badge{letter-spacing:0;color:var(--mute)}
 .f-shop .section{padding:clamp(20px,3vw,48px) 0}
 .f-shop .page-h1{font-size:clamp(38px,5.6vw,88px)}.f-shop .page-lede{font-size:clamp(18px,1.5vw,22px);color:inherit;margin-top:22px;line-height:1.45}
 .f-shop main .trust-row{border:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:0;padding:20px 0;font-size:16px;margin:32px 0}
@@ -576,3 +578,5 @@ body.t-page{background:#fff;color:var(--ink);font-size:17px}
 .f-shop .btn-ghost{color:var(--ink);border:2px solid var(--ink)}.f-shop .hero .btn-ghost,.f-shop .upsell:not(.tpl-card) .btn-ghost,.f-shop .sticky-bar .btn-ghost{color:#fff;border-color:#fff}
 .f-shop .card-grid .card{background:#fff;border:0;border-top:2px solid var(--ink);border-radius:0;padding:18px 0;color:var(--ink)}.f-shop .card-grid .card h2{color:var(--ink);font-size:22px;letter-spacing:-.02em}.f-shop .card-grid .card p{color:var(--mute)}
 .f-shop main a{overflow-wrap:anywhere}
+.f-shop .chip{min-width:30px}.f-shop .faq summary{padding-block:6px}
+.f-shop main h1:not(.page-h1){font-size:clamp(36px,4.6vw,68px)!important}
