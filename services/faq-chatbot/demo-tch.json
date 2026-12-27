@@ -1,7 +1,7 @@
 {
- "name": "TCH Works · ask us",
+ "name": "TCH · ask us",
  "colour": "#1f3fbf",
- "greeting": "Hi, I'm the TCH Works FAQ assistant. I only answer from TCH's own approved answers, so I won't make things up. Try a question, or tap one below.",
+ "greeting": "Hi, I'm the TCH FAQ assistant. I only answer from TCH's own approved answers, so I won't make things up. Try a question, or tap one below.",
  "fallback": "I don't have an approved answer for that, so I won't guess. Email [tchworks.shop@agentmail.to](mailto:tchworks.shop@agentmail.to) and a person will reply.",
  "suggest": [
   0,

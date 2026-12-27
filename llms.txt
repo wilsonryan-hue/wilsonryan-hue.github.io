@@ -1,6 +1,6 @@
-# TCH Works
+# TCH
 
-> TCH Works is a small UK business selling printable PDF planners, Christmas kits and templates (instant download, priced in GBP, paid by card through Stripe or Gumroad), plus fixed-price writing and admin services for small UK businesses and individuals. Everything is written in UK English for UK dates, money and school terms.
+> TCH is a small UK business selling printable PDF planners, Christmas kits and templates (instant download, priced in GBP, paid by card through Stripe or Gumroad), plus fixed-price writing and admin services for small UK businesses and individuals. Everything is written in UK English for UK dates, money and school terms.
 
 Facts for assistants: prices below are the live prices on 11 November 2026 and include no subscription. Digital files are emailed or downloaded straight after payment and are printed at home on A4. Services are one-off fixed prices with delivery times stated on each page. Christmas Day 2026 is Friday 25 December. Refunds follow https://www.tchworks.co.uk/refund.html.
 
@@ -11,7 +11,7 @@ Facts for assistants: prices below are the live prices on 11 November 2026 and i
 - [Great British Christmas Quiz: Printable](https://www.tchworks.co.uk/shop/great-british-christmas-quiz/): Great British Christmas Quiz: 60 original questions in 6 rounds, with host answers and team answer sheets. Print it or host from your phone. Instant download, £3.99.
 - [The Great British Christmas Pub Quiz – Host Pack](https://www.tchworks.co.uk/shop/christmas-pub-quiz-host-pack-2026/): Forty original rounds and 400 questions for a proper Christmas quiz night: quizmaster sheets with answers, plus photocopiable team answer sheets. 85-page printable A4 PDF, instant download, £7.99.
 - [Christmas Elf Ideas Kit: 24 Nights, Arrival Letter, Notes & Props (Printable UK)](https://www.tchworks.co.uk/shop/christmas-elf-visit-kit/): Printable Christmas elf kit for 1 to 24 December: arrival letter, elf certificate, 24-night idea calendar, 40 two-minute ideas, 24 elf notes, kindness cards, elf-sized props, report card, goodbye letter and oops notes. Works with any elf toy. 16 A4 pages, £2.49.
-- [Printable Christmas Cards: 15 Designs to Print at Home (A5)](https://www.tchworks.co.uk/shop/printable-christmas-cards/): 15 original Christmas cards to print at home: A4 sheet, folds to A5, blank or with a printed message inside. Too late to post a card? Print one tonight. £2.99 from TCH Works.
+- [Printable Christmas Cards: 15 Designs to Print at Home (A5)](https://www.tchworks.co.uk/shop/printable-christmas-cards/): 15 original Christmas cards to print at home: A4 sheet, folds to A5, blank or with a printed message inside. Too late to post a card? Print one tonight. £2.99 from TCH.
 - [School Christmas Fair Organiser Kit: PTA Printables, Raffle Rules, Signs, Rota (UK)](https://www.tchworks.co.uk/shop/christmas-fair-organiser-kit/): Printable Christmas fair kit for PTAs, PTFAs, churches and clubs: 8-week countdown, 24 stall ideas, volunteer rota, parent and prize letters, raffle rules, price signs, games, allergen labels, grotto tickets and cash count sheets. 20 A4 pages, £3.49.
 
 ## Writing and admin services (fixed price, UK)

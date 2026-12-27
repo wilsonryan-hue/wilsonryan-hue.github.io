@@ -1,4 +1,4 @@
-/* TCH Works calendar builder: makes RFC 5545 .ics files from a template's schedule.
+/* TCH calendar builder: makes RFC 5545 .ics files from a template's schedule.
    One implementation used both for the hosted files (run in Node) and in the browser. */
 (function (root) {
   'use strict';
@@ -60,14 +60,14 @@
       'SUMMARY:' + esc(o.summary));
     if (o.desc) L.push('DESCRIPTION:' + esc(o.desc));
     if (o.rrule) L.push('RRULE:' + o.rrule);
-    L.push('CATEGORIES:TCH Works', 'TRANSP:TRANSPARENT', 'BEGIN:VALARM', 'ACTION:DISPLAY', 'DESCRIPTION:' + esc(o.summary),
+    L.push('CATEGORIES:TCH', 'TRANSP:TRANSPARENT', 'BEGIN:VALARM', 'ACTION:DISPLAY', 'DESCRIPTION:' + esc(o.summary),
       'TRIGGER:' + (o.alarm ? '-PT' + o.alarm + 'M' : 'PT0S'), 'END:VALARM', 'END:VEVENT');
   }
   /* spec: {slug,name,events:[{summary,desc,rule,time,dur,alarm,offset,count}],countdown:{label,milestones:[[daysBefore,summary,desc]]}}
      opts: {start:'YYYY-MM-DD', eventDate:'YYYY-MM-DD'|null, stamp:'YYYYMMDDTHHMMSSZ', today:'YYYY-MM-DD'|null, recurring:true} */
   function build(spec, opts) {
     var stamp = opts.stamp || new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d+/, '');
-    var L = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//TCH Works//Template Calendar 1.0//EN', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH',
+    var L = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//TCH//Template Calendar 1.0//EN', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH',
       'X-WR-CALNAME:' + esc(spec.name), 'X-WR-TIMEZONE:Europe/London', 'X-PUBLISHED-TTL:PT12H'].concat(TZ);
     var tag = (opts.start || '') + (opts.eventDate ? '-' + opts.eventDate : '');
     if (opts.recurring !== false && opts.start) {

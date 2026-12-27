@@ -1,6 +1,6 @@
-/* TCH Works FAQ assistant v1. Answers only from the approved Q&A list passed in, so it never makes things up.
+/* TCH FAQ assistant v1. Answers only from the approved Q&A list passed in, so it never makes things up.
    Use: <script src="faq-bot.js" data-config="faq.json" defer></script>  (or set window.TCH_FAQ = {...} first)
-   No cookies, no tracking, no outside services. (c) 2026 TCH Works. */
+   No cookies, no tracking, no outside services. (c) 2026 TCH. */
 (function(){
 "use strict";
 var STOP="a an and are as at be but by can do does for from get got have how i if in is it its me my of on or our so that the there this to us was we what when where which who why will with you your yours am im i'm please hi hello hey".split(" ");

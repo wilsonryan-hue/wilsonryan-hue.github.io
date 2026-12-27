@@ -188,7 +188,7 @@
   "price": "7.99",
   "buy": "https://buy.stripe.com/8x2dR83GeePr2VGfex2880z",
   "page": "https://www.tchworks.co.uk/shop/revision-timetable/",
-  "pages": 11,
+  "pages": 12,
   "category": "study"
  },
  "exam-countdown": {
@@ -284,7 +284,7 @@
   "price": "4.99",
   "buy": "https://buy.stripe.com/4gM3cudgOdLnfIseat2881s",
   "page": "https://www.tchworks.co.uk/shop/weekly-planner-2027/",
-  "pages": 138,
+  "pages": 137,
   "category": "life"
  },
  "self-employed-log-2027-28": {
@@ -292,7 +292,7 @@
   "price": "4.99",
   "buy": "https://buy.stripe.com/eVqcN41y6fTv9k4fex2881t",
   "page": "https://www.tchworks.co.uk/shop/self-employed-log-2027-28/",
-  "pages": 104,
+  "pages": 92,
   "category": "work"
  },
  "daily-planner-undated": {
@@ -354,7 +354,7 @@
   "price": "2.99",
   "buy": "https://buy.stripe.com/00w3cu2Ca8r3eEo8Q92890g",
   "page": "https://www.tchworks.co.uk/shop/self-care-planner/",
-  "pages": 15,
+  "pages": 16,
   "category": "life",
   "calendar": true
  },
@@ -588,7 +588,7 @@
   "price": "19.99",
   "buy": "https://buy.stripe.com/8x2fZg1y66iV1RCgiB2890G",
   "page": "https://www.tchworks.co.uk/shop/new-templates-bundle/",
-  "pages": 570,
+  "pages": 571,
   "category": "life",
   "calendar": false
  }
