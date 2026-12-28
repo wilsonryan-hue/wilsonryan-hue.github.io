@@ -1,5 +1,5 @@
 (function(){const f=document.getElementById('pz'),cv=document.getElementById('pv'),k=f.dataset.kind,ctx=cv.getContext('2d');let bg=new Image();
-const FS='https://formsubmit.co/ajax/5ef8df14e630d4e3ca45379413bfa61b';
+tchWake();
 function v(n){const x=f.querySelector('[name='+n+']:checked')||f.querySelector('[name='+n+']');return x?x.value:''}
 function lines(){return ['l1','l2','l3'].map(n=>f.querySelector('[name='+n+']').value.trim()).filter(Boolean)}
 function drawText(c,W,H,cx,cy,maxW){const L=lines(),font=v('font');if(!L.length)return;let size=Math.min(H/(L.length*1.35),maxW/5);
@@ -18,7 +18,7 @@ setBg();
 f.addEventListener('submit',async e=>{e.preventDefault();if(!lines().length){alert('Type at least one line');return}const msg=document.getElementById('pzmsg'),btn=document.getElementById('pzbuy');btn.disabled=true;msg.textContent='Saving your design…';
  const code='P'+Date.now().toString(36).toUpperCase()+Math.random().toString(36).slice(2,6).toUpperCase(),g=v('g'),size=k==='tee'?v('size'):'';
  const data={_cc:'tchworks.shop@agentmail.to',_subject:'Personalised '+k+' design '+code,code,kind:k,colour:g,size,font:v('font'),ink:v('ink'),line1:lines()[0]||'',line2:lines()[1]||'',line3:lines()[2]||'',email:f.querySelector('[name=email]').value,preview_note:'print file is rebuilt at full size from these fields',_captcha:'false',_template:'table'};
- try{await fetch(FS,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(data)})}catch(err){}
+ await Promise.race([tchSend(data),new Promise(r=>setTimeout(r,10000))]);
  const ref=(k==='tee'?'ctee__'+code+'__'+g+'__'+size:'cmug__'+code).replace(/[^A-Za-z0-9_-]/g,'_');
  if(window.tchBuy)tchBuy('personalised '+k);const LS=JSON.parse(f.dataset.links||'{}');location.href=(LS['ctee|'+g+'|'+size]||f.dataset.link)+'?client_reference_id='+encodeURIComponent(ref)+'&prefilled_email='+encodeURIComponent(data.email)});
 })();
