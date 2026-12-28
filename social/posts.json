@@ -3,7 +3,7 @@
  "posts": [
   {
    "id": "p01-ten-thousand",
-   "status": "waiting",
+   "status": "go",
    "day": "2026-12-29",
    "time": "12:10",
    "picture": "https://www.tchworks.co.uk/social/p01-ten-thousand.jpg",
@@ -13,7 +13,7 @@
   },
   {
    "id": "p02-planner-2027",
-   "status": "waiting",
+   "status": "go",
    "day": "2026-12-31",
    "time": "12:10",
    "picture": "https://www.tchworks.co.uk/social/p02-planner-2027.jpg",
@@ -23,7 +23,7 @@
   },
   {
    "id": "p03-no-spend",
-   "status": "waiting",
+   "status": "go",
    "day": "2027-01-01",
    "time": "12:10",
    "picture": "https://www.tchworks.co.uk/social/p03-no-spend.jpg",
@@ -33,7 +33,7 @@
   },
   {
    "id": "p04-receipt",
-   "status": "waiting",
+   "status": "go",
    "day": "2027-01-03",
    "time": "12:10",
    "picture": "https://www.tchworks.co.uk/social/p04-receipt.jpg",
@@ -43,7 +43,7 @@
   },
   {
    "id": "p05-snowball",
-   "status": "waiting",
+   "status": "go",
    "day": "2027-01-05",
    "time": "12:10",
    "picture": "https://www.tchworks.co.uk/social/p05-snowball.jpg",
@@ -53,7 +53,7 @@
   },
   {
    "id": "p06-brick",
-   "status": "waiting",
+   "status": "go",
    "day": "2027-01-07",
    "time": "12:10",
    "picture": "https://www.tchworks.co.uk/social/p06-brick.jpg",
@@ -63,7 +63,7 @@
   },
   {
    "id": "p07-last-chip",
-   "status": "waiting",
+   "status": "go",
    "day": "2027-01-09",
    "time": "12:10",
    "picture": "https://www.tchworks.co.uk/social/p07-last-chip.jpg",
