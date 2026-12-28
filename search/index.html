@@ -16,4 +16,4 @@ var show=hits.filter(function(h){return !T||T=='All'||h[1][2]==T}).slice(0,60);N
 R.innerHTML=show.map(function(h){var d=h[1];return '<li><a href="'+d[1]+'">'+(d[4]?'<img src="'+d[4]+'" alt="" loading="lazy" width="400" height="300">':'')+'<em>'+esc(d[2])+'</em><b>'+esc(d[0])+'</b><small>'+esc(d[3])+'</small></a></li>'}).join('')}
 F.addEventListener('click',function(e){var b=e.target.closest('button');if(b){T=b.dataset.t;run()}});
 I.addEventListener('input',function(){T='';if(D)run()});document.querySelector('main form').addEventListener('submit',function(e){e.preventDefault();history.replaceState(null,'','?q='+encodeURIComponent(I.value));run()});
-fetch('/search/index.json').then(function(r){return r.json()}).then(function(d){D=d;run()})})()</script></body></html>
+fetch('/search/index.json').then(function(r){return r.json()}).then(function(d){D=d;run()})})()</script><script src="/js/count.js" defer></script></body></html>

@@ -61,18 +61,26 @@ if($('#basket'))data(function(d){var box=$('#basket');
   $('#proof-back').onclick=function(){$('#proof').hidden=true};
   $('#proof-pay').onclick=function(){var btn=this;btn.disabled=true;btn.textContent='Saving your cards...';
    var code='TCH-'+Date.now().toString(36).toUpperCase()+'-'+Math.random().toString(36).slice(2,6).toUpperCase(),email=$('#proof-email').value.trim(),items=idx.map(function(i){return b[i]});
-   var payload={_subject:'Card order '+code,_captcha:'false',_template:'box',order:code,email:email,size:k.split('|')[0],speed:k.split('|')[1],count:items.length,ready_ids:items.filter(function(x){return x.ready}).map(function(x){return x.design}).join(','),print_files:items.filter(function(x){return x.ready}).map(function(x){return 'https://www.tchworks.co.uk'+x.print}).join(' '),expected_total_pence:Math.round(d.prices[k.split('|')[0]][k.split('|')[1]]*100)*items.length,
+   var payload={_cc:'tchworks.shop@agentmail.to',_subject:'Card order '+code,_captcha:'false',_template:'box',order:code,email:email,size:k.split('|')[0],speed:k.split('|')[1],count:items.length,ready_ids:items.filter(function(x){return x.ready}).map(function(x){return x.design}).join(','),print_files:items.filter(function(x){return x.ready}).map(function(x){return 'https://www.tchworks.co.uk'+x.print}).join(' '),expected_total_pence:Math.round(d.prices[k.split('|')[0]][k.split('|')[1]]*100)*items.length,
     cards:JSON.stringify(items.map(function(it){var c=Object.assign({},it);delete c.photo;if(c.ready){c.print='https://www.tchworks.co.uk'+c.print}c.hasPhoto=!!it.photo;return c}))};
    var rcpts=items.map(function(it,n){var r=it.rcpt||{};return r.line1?('Card '+(n+1)+' ('+(it.headline||it.name||'')+'): '+(r.name||'')+', '+r.line1+(r.line2?', '+r.line2:'')+', '+(r.town||'')+', '+(r.postcode||'')):''}).filter(Boolean);if(rcpts.length)payload.recipient_addresses=rcpts.join(' | ');
-   localStorage.setItem('tchlast',JSON.stringify({code:code,group:k,count:items.length,total:Math.round(d.prices[k.split('|')[0]][k.split('|')[1]]*100)*items.length,expected_total_pence:Math.round(d.prices[k.split('|')[0]][k.split('|')[1]]*100)*items.length,email:email,t:Date.now()}));
-   function go(){var u=d.links[k+'|'+items.length]+'?client_reference_id='+encodeURIComponent(code);if(email)u+='&prefilled_email='+encodeURIComponent(email);location.href=u}
-   fetch(d.form,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(payload)}).catch(function(){});
-   go()}}
+   localStorage.setItem('tchlast',JSON.stringify({code:code,group:k,count:items.length,photo:items.some(function(x){return !!x.photo}),total:Math.round(d.prices[k.split('|')[0]][k.split('|')[1]]*100)*items.length,expected_total_pence:Math.round(d.prices[k.split('|')[0]][k.split('|')[1]]*100)*items.length,email:email,t:Date.now()}));
+   function go(){var u=d.links[k+'|'+items.length]+'?client_reference_id='+encodeURIComponent(code);if(email)u+='&prefilled_email='+encodeURIComponent(email);if(window.tchBuy)tchBuy('basket');location.href=u}
+   /* wait for the order details to arrive before leaving for payment; if they don't, the thank-you page sends them again */
+   try{localStorage.setItem('tchorder',JSON.stringify(payload))}catch(e){}
+   var left=0;function leave(){if(!left){left=1;go()}}
+   var body=JSON.stringify(payload),pics=items.map(function(it,n){return it.photo?[n+1,it.photo]:null}).filter(Boolean),opt={method:'POST',keepalive:body.length<60000,headers:{'Content-Type':'application/json',Accept:'application/json'},body:body};
+   if(pics.length){try{var fd=new FormData();Object.keys(payload).forEach(function(x){fd.append(x,payload[x])});pics.forEach(function(x){var q=atob(x[1].split(',')[1]),u8=new Uint8Array(q.length);for(var z=0;z<q.length;z++)u8[z]=q.charCodeAt(z);fd.append('photo'+x[0],new Blob([u8],{type:'image/jpeg'}),code+'-card'+x[0]+'.jpg')});opt={method:'POST',headers:{Accept:'application/json'},body:fd}}catch(e){}}
+   fetch(d.form,opt).then(function(r){return r.json()}).then(function(r){if(String(r.success)==='true')localStorage.removeItem('tchorder')}).catch(function(){}).then(leave);
+   setTimeout(leave,pics.length?20000:7000)}}
  render()});
 // ===== thanks
 var ty=$('#ty');if(ty){try{var o=JSON.parse(localStorage.getItem('tchlast')||'null'),sid=new URLSearchParams(location.search).get('session_id')||'';
  if(o){ty.innerHTML='<p><b>Your order code:</b> '+esc(o.code)+'</p>';
-  if(!o.paid){fetch('https://formsubmit.co/ajax/5ef8df14e630d4e3ca45379413bfa61b',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({_subject:'Card order PAID '+o.code,_captcha:'false',order:o.code,stripe_session:sid,count:o.count,expected_total_pence:o.total})}).catch(function(){});
+  if(o.photo)ty.innerHTML+='<p><b>One more thing: your photo.</b> Please email the original to <a href="mailto:tchworks.shop@agentmail.to?subject=Photo%20for%20'+encodeURIComponent(o.code)+'">tchworks.shop@agentmail.to</a> with that code. The copy from your phone or camera prints sharper than the one in the preview.</p>';
+  if(!o.paid){var un=null;try{un=JSON.parse(localStorage.getItem('tchorder')||'null')}catch(e){}
+   if(un&&un.order===o.code){un._subject='Card order (sent again after payment) '+o.code;fetch('https://formsubmit.co/ajax/5ef8df14e630d4e3ca45379413bfa61b',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(un)}).then(function(r){return r.json()}).then(function(r){if(String(r.success)==='true')localStorage.removeItem('tchorder')}).catch(function(){})}
+   fetch('https://formsubmit.co/ajax/5ef8df14e630d4e3ca45379413bfa61b',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({_cc:'tchworks.shop@agentmail.to',_subject:'Card order PAID '+o.code,_captcha:'false',order:o.code,stripe_session:sid,count:o.count,expected_total_pence:o.total})}).catch(function(){});
    var b=getB().filter(function(it){return it.size+'|'+it.speed!==o.group});setB(b);o.paid=true;localStorage.setItem('tchlast',JSON.stringify(o))}
   if(getB().length)ty.innerHTML+='<p>You still have cards in your <a href="/cards/basket/">basket</a> for a different size or delivery speed.</p>'}}catch(e){}}
 })();
