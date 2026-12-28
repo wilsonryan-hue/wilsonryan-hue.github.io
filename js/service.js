@@ -2,7 +2,7 @@
 (function(){
 var S='https://tch-fulfilment.onrender.com',$=function(i){return document.getElementById(i)},q=new URLSearchParams(location.search);
 var J={
-cv:['CV rewrite',[['old','Your current CV','Paste the words, or add the file below. Rough is fine.',1],['job','The job you want','A job title, or paste the advert.',1],['wins','Three things you did well at work','Numbers help: how many, how much, how often.',1],['add','Licences, courses or languages to include','',0],['avoid','Anything to leave out','',0]]],
+cv:['CV rewrite',[['old','Your current CV','Paste the words, or add the file below. Rough is fine.',2],['job','The job you want','A job title, or paste the advert.',1],['wins','Three things you did well at work','Numbers help: how many, how much, how often.',1],['add','Licences, courses or languages to include','',0],['avoid','Anything to leave out','',0]]],
 speech:['Speech',[['who','What is the occasion, who are you, and who is it about?','',1],['date','The date of the event','',1],['stories','Three or four stories or memories','A few lines each. The small details are the good bit.',1],['tone','How should it sound?','Funny, soft, dry, short, nervous. And who will be in the room?',1],['avoid','Anything we must not mention','',0]]],
 proof:['Proofreading',[['text','Paste your document','Or add the file below.',0],['who','Who is it for?','',1],['style','Any house style or words to keep as they are','',0]]],
 products:['Product descriptions',[['list','Your products','One per line or paste the supplier details. Sizes, materials and what is in the box.',1],['buyer','Who buys from you, and why you?','',1],['tone','Two or three words for how you sound','',0],['avoid','Claims or words to avoid','',0]]],
@@ -17,12 +17,15 @@ function due(n){var d=new Date();while(n>0){d.setDate(d.getDate()+1);var k=d.toI
 function say(d){return d.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'})}
 function sleep(n){return new Promise(function(r){setTimeout(r,n)})}
 function send(o,first){var n=0;return (function go(){return tchSend(o,{noForm:!first||n>0}).then(function(ok){if(ok)return true;if(++n>5)return false;return sleep(6000).then(go)})})()}
+/* ---- services added later are plain data in /services/jobs.json: questions only, shown as text ---- */
+async function more(){for(var i=0;i<4;i++){try{var r=await fetch('/services/jobs.json',{cache:'no-cache'});if(r.ok){var x=await r.json();Object.keys(x).forEach(function(k){if(/^[a-z]{3,20}$/.test(k)&&!Object.prototype.hasOwnProperty.call(J,k)&&Array.isArray(x[k])&&Array.isArray(x[k][1]))J[k]=x[k]});return}}catch(e){}await sleep(1500)}}
 /* ---- brief ---- */
-if($('f')){var job=q.get('job'),C,sent;
-if(!J[job]){Object.keys(J).forEach(function(k){var a=document.createElement('a');a.className='btn btn-secondary';a.textContent=J[k][0];a.href='?job='+k;$('jobs').appendChild(a)})}
+if($('f'))(async function(){var job=q.get('job'),C,sent;if(!Object.prototype.hasOwnProperty.call(J,job))await more();
+if(!Object.prototype.hasOwnProperty.call(J,job)){Object.keys(J).forEach(function(k){var a=document.createElement('a');a.className='btn btn-secondary';a.textContent=J[k][0];a.href='?job='+k;$('jobs').appendChild(a)})}
 else{$('pick').hidden=true;$('f').hidden=false;$('lede').textContent=J[job][0]+'. The more you tell us, the better it comes back. It takes about ten minutes.';
 J[job][1].forEach(function(x){var l=document.createElement('label'),t=document.createElement('textarea');l.htmlFor=t.id='q-'+x[0];l.textContent=x[1];if(x[2]||!x[3]){var s=document.createElement('small');s.textContent=(x[2]+(x[3]?'':' You can leave this one empty.')).trim();l.appendChild(s)}t.required=!!x[3];t.maxLength=70000;$('q').appendChild(l);$('q').appendChild(t)});
 if(window.tchWake)tchWake();
+$('files').addEventListener('change',function(){var has=this.files.length>0;J[job][1].forEach(function(x){if(x[3]===2)$('q-'+x[0]).required=!has})}); /* 2 means: needed, unless a file is added */
 $('f').addEventListener('submit',async function(e){e.preventDefault();if(sent)return;var said=$('said'),b=$('go'),fs=Array.from($('files').files),tot=fs.reduce(function(a,f){return a+f.size},0);
 if(tot>300*1024){said.textContent='Those files come to '+Math.round(tot/1024)+' KB and the limit is 300 KB. Paste the words in the box above instead, or save a smaller copy.';return}
 if(job==='sheet'&&!fs.length){said.textContent='Please add the file you want cleaned.';return}
@@ -35,7 +38,7 @@ var ok=await send({_subject:'Service job: '+J[job][0],Type:'Service job',Job:job
 if(!ok){b.disabled=false;said.textContent='That did not go through. Your answers are still here, so please try again in a minute.';return}}
 sent=true;var u=location.origin+'/services/collect/#'+C+'.'+by.toISOString().slice(0,10);$('f').hidden=true;$('done').hidden=false;$('by').textContent='the end of '+say(by);$('own').textContent=u;$('own').href=u;
 $('mail').href='mailto:'+encodeURIComponent($('em').value.trim())+'?subject='+encodeURIComponent('My TCH job: collect it here')+'&body='+encodeURIComponent('My finished work will be here by '+say(by)+':\n\n'+u);$('wa').href='https://wa.me/?text='+encodeURIComponent('My TCH work will be here by '+say(by)+': '+u);
-$('copy').onclick=function(){navigator.clipboard.writeText(u).then(function(){$('copy').textContent='Copied'})};try{localStorage.setItem('tchjob',u)}catch(x){}scrollTo(0,0)})}}
+$('copy').onclick=function(){navigator.clipboard.writeText(u).then(function(){$('copy').textContent='Copied'})};try{localStorage.setItem('tchjob',u)}catch(x){}scrollTo(0,0)})}})();
 /* ---- collection ---- */
 if($('ch')){var m=/^#([A-Za-z0-9_-]{28})(?:\.(\d{4}-\d\d-\d\d))?$/.exec(location.hash),h=$('h'),l=$('l');
 if(!m){h.textContent='This address is not complete';l.textContent='Please open the full address you saved when you sent us your job. It has a long code at the end.'}

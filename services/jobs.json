@@ -1,0 +1,37 @@
+{
+ "statement": [
+  "Job statement check",
+  [
+   [
+    "job",
+    "Which job is it, and who is it with?",
+    "The title, the band or grade, and the employer.",
+    1
+   ],
+   [
+    "spec",
+    "Paste the person specification",
+    "Every essential and desirable point. Or add the file below.",
+    2
+   ],
+   [
+    "draft",
+    "Paste your draft",
+    "Rough is fine, but it has to be yours. Bullet points are a good start.",
+    2
+   ],
+   [
+    "limit",
+    "The word limit, and the closing date",
+    "It is on the form or in the advert. We need 3 working days.",
+    1
+   ],
+   [
+    "rules",
+    "Does the employer say anything about using AI or getting help?",
+    "Copy the line if there is one, so that we stay inside it.",
+    0
+   ]
+  ]
+ ]
+}

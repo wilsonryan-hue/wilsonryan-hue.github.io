@@ -32,7 +32,22 @@
 .faq dt{font-weight:700;margin-top:1rem} .faq dd{margin:.25rem 0 0}
 @media (max-width:640px){.ba{grid-template-columns:1fr}}
 </style>
-<link rel="preload" href="/css/fonts/mona-sans.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/css/tch.css?v=8f3681"><link rel="stylesheet" href="/css/shop.css"></head>
+<link rel="preload" href="/css/fonts/mona-sans.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/css/tch.css?v=8f3681"><link rel="stylesheet" href="/css/shop.css"><style id="sv">
+.sv{max-width:760px;margin:0 auto;padding-bottom:40px}
+.sv label{display:block;font-weight:700;font-size:18px;line-height:1.35;margin:30px 0 8px}
+.sv label small{display:block;font-weight:400;font-size:16px;line-height:1.5;color:var(--mute,#5c5a70);margin-top:3px}
+.sv textarea,.sv input[type=email],.sv input[type=file]{display:block;width:100%;box-sizing:border-box;font:inherit;font-size:17px;line-height:1.5;color:#15132b;background:#fff;border:1px solid #8d8c99;border-radius:4px;padding:13px 14px}
+.sv textarea{min-height:128px;resize:vertical}
+.sv input[type=file]{border-style:dashed;padding:18px 14px;cursor:pointer}
+.sv textarea:focus,.sv input:focus{outline:3px solid #2a4dd1;outline-offset:1px;border-color:#15132b}
+.sv form p{margin:24px 0 0;max-width:62ch}
+.sv #go{min-height:54px;padding:0 34px;font-size:18px}
+.sv .said:empty{display:none}.sv .said{background:#fbf2e5;padding:14px 16px;border-radius:4px;font-weight:600}
+.sv .row{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0}
+.sv .own{display:block;overflow-wrap:anywhere;background:#f3f3f6;border-radius:4px;padding:18px;font-weight:700;margin:18px 0}
+@media(max-width:520px){.sv #go,.sv .row .btn{width:100%;text-align:center}}
+</style>
+</head>
 <body class="t-page f-shop"><header class="t-head"><a class="t-logo" href="/" aria-label="TCH home">TCH</a><nav class="t-nav" aria-label="Shop sections"><a href="/cards/">Cards</a><a href="/shop/">Template Vault</a><a href="/t-shirts/">T-shirts</a><a href="/mugs/">Mugs</a><a href="/gifts/">Gifts</a><a href="/hoodies/">Hoodies</a><a href="/cards/unreasonable/">Unreasonable</a></nav><form class="t-find" action="/search/" method="get" role="search"><input type="search" name="q" placeholder="Dad, golf" aria-label="Search the shop"><button type="submit" aria-label="Search"><i class="t-i t-is"></i><span>Search</span></button></form><a class="t-bag" href="/cards/basket/" aria-label="Card basket"><i class="t-i t-ib"></i><span>Basket</span> <b id="bcount"></b></a></header><main class="section"><div class="wrap narrow sv"><h1 class="page-h1" id="h">Looking for your work</h1><p class="page-lede" id="l">This can take a minute.</p><div id="out"></div>
 <form id="ch" hidden><h2>Want something changed?</h2><p>Tell us everything in one go. The changed version replaces this one, on this same page, within 3 working days.</p><label for="w">What should be different?</label><textarea id="w" required></textarea><p><button class="btn btn-primary" type="submit">Send my changes</button></p><p class="said" id="cs" role="status"></p></form>
 <p id="help">Something wrong? Email <a href="mailto:tchworks.shop@agentmail.to">tchworks.shop@agentmail.to</a> with your Stripe receipt number. If we miss our date, you can have your money back.</p></div></main><script src="/js/send.js"></script><script src="/js/service.js"></script>
