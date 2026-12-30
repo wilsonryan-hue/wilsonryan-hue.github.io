@@ -2,16 +2,6 @@
  "about": "Posts for TCH, written and checked by the MD. Post only items whose status is go and whose day is today.",
  "posts": [
   {
-   "id": "p02-planner-2027",
-   "status": "go",
-   "day": "2027-01-04",
-   "time": "12:10",
-   "picture": "https://www.tchworks.co.uk/social/p02-planner-2027.jpg",
-   "caption": "Every week of 2027 on its own page, with the bank holidays and England school terms already filled in. £4.99. It downloads as soon as you pay. Print the weeks you want and write on them.",
-   "threads_link": "https://www.tchworks.co.uk/shop/weekly-planner-2027/?src=threads",
-   "instagram_last_line": "tchworks.co.uk"
-  },
-  {
    "id": "p05-snowball",
    "status": "go",
    "day": "2026-12-30",
@@ -19,6 +9,16 @@
    "picture": "https://www.tchworks.co.uk/social/p05-snowball.jpg",
    "caption": "The Christmas statements are landing. List what you owe, pick the order, watch each one go. £9.99, instant download. If money is a real worry, talk to StepChange first. They are free.",
    "threads_link": "https://www.tchworks.co.uk/shop/debt-snowball-payoff-uk/?src=threads",
+   "instagram_last_line": "tchworks.co.uk"
+  },
+  {
+   "id": "p02-planner-2027",
+   "status": "go",
+   "day": "2026-12-31",
+   "time": "12:10",
+   "picture": "https://www.tchworks.co.uk/social/p02-planner-2027.jpg",
+   "caption": "Every week of 2027 on its own page, with the bank holidays and England school terms already filled in. £4.99. It downloads as soon as you pay. Print the weeks you want and write on them.",
+   "threads_link": "https://www.tchworks.co.uk/shop/weekly-planner-2027/?src=threads",
    "instagram_last_line": "tchworks.co.uk"
   },
   {
@@ -42,6 +42,16 @@
    "instagram_last_line": "tchworks.co.uk"
   },
   {
+   "id": "p13-cv-rewrite",
+   "status": "go",
+   "day": "2027-01-01",
+   "time": "12:10",
+   "picture": "https://www.tchworks.co.uk/social/p13-cv-rewrite.jpg",
+   "caption": "A made-up CV, before and after. Send us yours, however rough, and answer a short form. AI does the rewriting and uses only what you tell us. If the job says no AI, use our free CV checker and write it yourself. £25.",
+   "threads_link": "https://www.tchworks.co.uk/services/cv-rewrite/?src=threads",
+   "instagram_last_line": "tchworks.co.uk/services/cv-rewrite"
+  },
+  {
    "id": "p10-52-weeks",
    "status": "go",
    "day": "2027-01-02",
@@ -54,7 +64,7 @@
   {
    "id": "p09-statement",
    "status": "go",
-   "day": "2027-01-03",
+   "day": "2027-01-02",
    "time": "12:10",
    "picture": "https://www.tchworks.co.uk/social/p09-statement.jpg",
    "caption": "NHS, council and Civil Service forms want proof for every point on the list. Send us your draft and the advert. We show you what is clear, thin or missing, and you write the fix. £25, back within 3 working days. AI does the checking.",
@@ -64,7 +74,7 @@
   {
    "id": "p11-tax-bill",
    "status": "go",
-   "day": "2027-01-05",
+   "day": "2027-01-03",
    "time": "12:10",
    "picture": "https://www.tchworks.co.uk/social/p11-tax-bill.jpg",
    "caption": "If your first big Self Assessment bill looks too big, it is probably payments on account: money towards next year, worked out from this year’s bill. Put your figures in and see what is due on 31 January and 31 July. Free, no sign-up.",
@@ -72,34 +82,24 @@
    "instagram_last_line": "tchworks.co.uk/free/payments-on-account-calculator"
   },
   {
-   "id": "p12-easter",
-   "status": "go",
-   "day": "2027-01-06",
-   "time": "12:10",
-   "picture": "https://www.tchworks.co.uk/social/p12-easter.jpg",
-   "caption": "Tuesday 30 March to Friday 2 April. Ask before the person at the next desk does. The best days to book for the rest of 2027 are free on our site, with Scotland and Northern Ireland too.",
-   "threads_link": "https://www.tchworks.co.uk/guides/uk-bank-holidays-2027-annual-leave-planner/?src=threads",
-   "instagram_last_line": "tchworks.co.uk/guides"
-  },
-  {
-   "id": "p13-cv-rewrite",
-   "status": "go",
-   "day": "2027-01-07",
-   "time": "12:10",
-   "picture": "https://www.tchworks.co.uk/social/p13-cv-rewrite.jpg",
-   "caption": "A made-up CV, before and after. Send us yours, however rough, and answer a short form. AI does the rewriting and uses only what you tell us. If the job says no AI, use our free CV checker and write it yourself. £25.",
-   "threads_link": "https://www.tchworks.co.uk/services/cv-rewrite/?src=threads",
-   "instagram_last_line": "tchworks.co.uk/services/cv-rewrite"
-  },
-  {
    "id": "p14-speech",
    "status": "go",
-   "day": "2027-01-08",
+   "day": "2027-01-03",
    "time": "12:10",
    "picture": "https://www.tchworks.co.uk/social/p14-speech.jpg",
    "caption": "Best man, father of the bride, somebody’s 50th. Paste the speech in and see the minutes, whether that suits the job, and which sentences will leave you short of breath. Better to find out in the kitchen.",
    "threads_link": "https://www.tchworks.co.uk/free/speech-length-calculator/?src=threads",
    "instagram_last_line": "tchworks.co.uk/free/speech-length-calculator"
+  },
+  {
+   "id": "p12-easter",
+   "status": "go",
+   "day": "2027-01-04",
+   "time": "12:10",
+   "picture": "https://www.tchworks.co.uk/social/p12-easter.jpg",
+   "caption": "Tuesday 30 March to Friday 2 April. Ask before the person at the next desk does. The best days to book for the rest of 2027 are free on our site, with Scotland and Northern Ireland too.",
+   "threads_link": "https://www.tchworks.co.uk/guides/uk-bank-holidays-2027-annual-leave-planner/?src=threads",
+   "instagram_last_line": "tchworks.co.uk/guides"
   },
   {
    "id": "p07-still-fancy-you",
