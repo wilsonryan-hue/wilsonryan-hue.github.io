@@ -1,6 +1,8 @@
 /* The opening film on the homepage. Plays once each time someone opens the site in a new tab. Browsers do not let a page
    make noise until it is touched, so it tries with sound, and if that is refused it plays silently with a sound button. */
-(function(){var again=/[?&]film=1/.test(location.search);
+(function(){var btn=document.getElementById('filmgo');if(btn)btn.onclick=function(e){if(!window.HTMLDialogElement)return;e.preventDefault();film(1)};
+film(0);
+function film(tap){var again=tap||/[?&]film=1/.test(location.search);
 try{if(!again&&(navigator.webdriver||sessionStorage.getItem('tchfilm')))return}catch(e){}
 var calm=(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)||(navigator.connection&&navigator.connection.saveData);
 if(calm&&!again)return;
@@ -15,4 +17,5 @@ document.head.appendChild(st);document.body.appendChild(d);if(!d.showModal){d.re
 try{sessionStorage.setItem('tchfilm','1')}catch(e){}
 d.showModal();o.style.overflow='hidden';
 v.play().catch(function(){if(gone)return;v.muted=true;so.hidden=false;v.play().catch(function(){})});
+}
 })();
