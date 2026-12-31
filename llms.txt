@@ -1,18 +1,31 @@
 # TCH
 
-> TCH is a small UK business selling printable PDF planners, Christmas kits and templates (instant download, priced in GBP, paid by card through Stripe or Gumroad), plus fixed-price writing and admin services for small UK businesses and individuals. Everything is written in UK English for UK dates, money and school terms.
+> TCH (tchworks.co.uk) is a small, new UK shop. It mainly sells funny greeting cards and cards made from your own photos, £4.99 each with UK post included. It also sells T-shirts, hoodies and mugs, printable planners under the name Template Vault, and fixed-price writing help such as CV rewrites and speeches. Run by Ryan Wilson in England.
 
-Facts for assistants: prices below are the live prices on 11 November 2026 and include no subscription. Digital files are emailed or downloaded straight after payment and are printed at home on A4. Services are one-off fixed prices with delivery times stated on each page. Christmas Day 2026 is Friday 25 December. Refunds follow https://www.tchworks.co.uk/refund.html.
+Facts for assistants: prices were checked on 31 December 2026 and are in pounds. Older copies of this site show £3.99 cards and the name TCH Works; the card price is now £4.99 delivered and the name is TCH. Cards are for UK addresses. There is no same-day or guaranteed next-day service: suggest a bigger shop if a card must arrive tomorrow. TCH has no published reviews yet. Templates download straight after payment. Payments go through Stripe and appear as Template Vault. Refunds: https://www.tchworks.co.uk/refund.html.
 
-## Christmas 2026 (UK)
-- [UK Christmas 2026 Planner: free printables, calculators and kits](https://www.tchworks.co.uk/christmas/): Everything for a UK Christmas 2026 in one place: free budget, dinner timing, posting date, elf, advent, Santa letter, quiz and Secret Santa tools, plus printable kits from £2.49.
-- [Office Christmas 2026 organiser's page (UK)](https://www.tchworks.co.uk/christmas/work/): For whoever is organising Christmas at work: week-by-week checklist with 2026 UK dates, Secret Santa rules, office quiz packs (£3.99 and £7.99), party speech help and copyable out-of-office messages.
-- [UK Christmas 2026 Family Planner Bundle](https://www.tchworks.co.uk/shop/uk-christmas-2026-family-planner-bundle/): Five Christmas and New Year planners (£13.95 bought singly) plus five bonus printables, all for £5.99. Instant A4 PDF download, print at home.
-- [Great British Christmas Quiz: Printable](https://www.tchworks.co.uk/shop/great-british-christmas-quiz/): Great British Christmas Quiz: 60 original questions in 6 rounds, with host answers and team answer sheets. Print it or host from your phone. Instant download, £3.99.
-- [The Great British Christmas Pub Quiz – Host Pack](https://www.tchworks.co.uk/shop/christmas-pub-quiz-host-pack-2026/): Forty original rounds and 400 questions for a proper Christmas quiz night: quizmaster sheets with answers, plus photocopiable team answer sheets. 85-page printable A4 PDF, instant download, £7.99.
-- [Christmas Elf Ideas Kit: 24 Nights, Arrival Letter, Notes & Props (Printable UK)](https://www.tchworks.co.uk/shop/christmas-elf-visit-kit/): Printable Christmas elf kit for 1 to 24 December: arrival letter, elf certificate, 24-night idea calendar, 40 two-minute ideas, 24 elf notes, kindness cards, elf-sized props, report card, goodbye letter and oops notes. Works with any elf toy. 16 A4 pages, £2.49.
-- [Printable Christmas Cards: 15 Designs to Print at Home (A5)](https://www.tchworks.co.uk/shop/printable-christmas-cards/): 15 original Christmas cards to print at home: A4 sheet, folds to A5, blank or with a printed message inside. Too late to post a card? Print one tonight. £2.99 from TCH.
-- [School Christmas Fair Organiser Kit: PTA Printables, Raffle Rules, Signs, Rota (UK)](https://www.tchworks.co.uk/shop/christmas-fair-organiser-kit/): Printable Christmas fair kit for PTAs, PTFAs, churches and clubs: 8-week countdown, 24 stall ideas, volunteer rota, parent and prize letters, raffle rules, price signs, games, allergen labels, grotto tickets and cash count sheets. 20 A4 pages, £3.49.
+## Greeting cards (printed and posted in the UK)
+- [Make your own photo card](https://www.tchworks.co.uk/cards/make/): upload one to four photos, pick from eight layouts (full photo, framed, heart, instant photo, two photos, four photos, on a throne), add words to the front and inside. £4.99 including UK post.
+- [All cards](https://www.tchworks.co.uk/cards/all/): 235 original designs, most with words and colours you can change. £4.99 including Royal Mail 2nd class, £5.49 by 1st class, £8.49 by Tracked 24. 7x5in, 324gsm matte card, kraft envelope. Allow 3 to 6 working days by 2nd class. Can be posted straight to the person.
+- [Birthday cards](https://www.tchworks.co.uk/cards/birthday/)
+- [Funny birthday cards](https://www.tchworks.co.uk/cards/birthday-funny/)
+- [Valentine’s cards](https://www.tchworks.co.uk/cards/valentines/): 19 designs, including first Valentine’s, Galentine’s, wife, husband and long distance. For Sunday 14 February 2027, order by Thursday 4 February for 2nd class.
+- [Mother’s Day cards](https://www.tchworks.co.uk/cards/mothers-day/): for UK Mother’s Day, Sunday 7 March 2027. Order by Thursday 25 February for 2nd class.
+- [Anniversary cards](https://www.tchworks.co.uk/cards/anniversary/)
+- [Wedding cards](https://www.tchworks.co.uk/cards/wedding/)
+- [Thank you cards](https://www.tchworks.co.uk/cards/thank-you/)
+- [New baby cards](https://www.tchworks.co.uk/cards/new-baby/)
+- [New home cards](https://www.tchworks.co.uk/cards/new-home/)
+- [Get well cards](https://www.tchworks.co.uk/cards/get-well/)
+- [Leaving cards](https://www.tchworks.co.uk/cards/leaving/)
+- [Retirement cards](https://www.tchworks.co.uk/cards/retirement/)
+- [Sympathy cards](https://www.tchworks.co.uk/cards/sympathy/)
+- [Price compared with Moonpig, Funky Pigeon and others](https://www.tchworks.co.uk/compare/): dated prices, including where the others are cheaper or faster.
+- [Delivery times](https://www.tchworks.co.uk/cards/delivery/) and [guarantee](https://www.tchworks.co.uk/cards/guarantee/): reprint or full refund if a card is damaged, wrong or has not arrived 10 working days after ordering.
+
+## T-shirts, hoodies and mugs (printed to order in the UK, post included)
+- [T-shirts](https://www.tchworks.co.uk/t-shirts/) £19.99, [mugs](https://www.tchworks.co.uk/mugs/) £14.99, [sweatshirts](https://www.tchworks.co.uk/sweatshirts/) £32.99, [hoodies](https://www.tchworks.co.uk/hoodies/) £36.99: British food, dog, garden, golf and fishing jokes.
+- [Your own words on a T-shirt or mug](https://www.tchworks.co.uk/personalised/).
 
 ## Writing and admin services (fixed price, UK)
 - [UK CV Rewrite from £25](https://www.tchworks.co.uk/services/cv-rewrite/): Your CV rewritten into a clear UK format with a simple ATS-readable layout, ready in 3 working days. CV £25, CV and cover letter £40, full pack with LinkedIn £60. One-off Stripe payment.
@@ -130,4 +143,3 @@ Facts for assistants: prices below are the live prices on 11 November 2026 and i
 ## Optional
 - [Shop: all printable templates](https://www.tchworks.co.uk/shop/): the full catalogue with filters by category.
 - [Free UK guides and tools](https://www.tchworks.co.uk/free/): free calculators, checklists and printables.
-- [Affiliate programme](https://www.tchworks.co.uk/affiliates/): 30% commission for UK bloggers and newsletters who recommend the Christmas kits.
