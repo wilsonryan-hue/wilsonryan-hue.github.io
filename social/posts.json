@@ -53,11 +53,11 @@
   },
   {
    "id": "p10-52-weeks",
-   "status": "waiting",
+   "status": "go",
    "day": "2027-01-02",
    "time": "12:10",
-   "picture": "https://www.tchworks.co.uk/social/p10-52-weeks.jpg",
-   "caption": "Save £1 in the first week, £2 in the second, and so on for 52 weeks. It comes to £1,378. Monday 4 January is a tidy day to start. The key dates and every monthly total are free on our site, and there is a £4.99 tracker if you like ticking boxes.",
+   "picture": "https://www.tchworks.co.uk/social/p10-52-weeks-free.jpg",
+   "caption": "Save £1 in the first week, £2 in the second, and so on for 52 weeks. It comes to £1,378. Monday 4 January is a tidy day to start. The key dates and every monthly total are free to read on our site.",
    "threads_link": "https://www.tchworks.co.uk/guides/52-week-savings-challenge-2027-uk/?src=threads",
    "instagram_last_line": "www.tchworks.co.uk/guides"
   },
@@ -70,6 +70,16 @@
    "caption": "NHS, council and Civil Service forms want proof for every point on the list. Send us your draft and the advert. We show you what is clear, thin or missing, and you write the fix. £25, back within 3 working days. AI does the checking.",
    "threads_link": "https://www.tchworks.co.uk/services/job-statement-check/?src=threads",
    "instagram_last_line": "www.tchworks.co.uk/services/job-statement-check"
+  },
+  {
+   "id": "p21-cv-packing",
+   "status": "go",
+   "day": "2027-01-02",
+   "time": "12:10",
+   "picture": "https://www.tchworks.co.uk/social/p21-cv-packing.jpg",
+   "caption": "A made-up CV line, before and after. The second one says how much, and starts with what you did. Paste your own CV in and see which lines to fix, and why. Yours have to be true. Free, no sign-up.",
+   "threads_link": "https://www.tchworks.co.uk/free/cv-check/?src=threads",
+   "instagram_last_line": "www.tchworks.co.uk/free/cv-check"
   },
   {
    "id": "p03-no-spend",
@@ -92,6 +102,26 @@
    "instagram_last_line": "www.tchworks.co.uk/services/cv-rewrite"
   },
   {
+   "id": "p22-sunday-31",
+   "status": "go",
+   "day": "2027-01-03",
+   "time": "12:10",
+   "picture": "https://www.tchworks.co.uk/social/p22-sunday-31.jpg",
+   "caption": "That is the day an online Self Assessment return and the tax are due. Treat Friday 29 January as the real deadline. The other fixed UK dates for 2027 are in one month-by-month table, free to read.",
+   "threads_link": "https://www.tchworks.co.uk/guides/uk-life-admin-calendar-2027-deadlines-month-by-month/?src=threads",
+   "instagram_last_line": "www.tchworks.co.uk/guides"
+  },
+  {
+   "id": "p23-cv-training",
+   "status": "go",
+   "day": "2027-01-03",
+   "time": "12:10",
+   "picture": "https://www.tchworks.co.uk/social/p23-cv-training.jpg",
+   "caption": "Another made-up CV line, mended. “Helped with” hides the good bit. Say how many, and what your part was. Our free checker shows you which of your own lines to fix. What you paste stays on the page.",
+   "threads_link": "https://www.tchworks.co.uk/free/cv-check/?src=threads",
+   "instagram_last_line": "www.tchworks.co.uk/free/cv-check"
+  },
+  {
    "id": "p12-easter",
    "status": "go",
    "day": "2027-01-04",
@@ -100,6 +130,16 @@
    "caption": "Tuesday 30 March to Friday 2 April. Ask before the person at the next desk does. The best days to book for the rest of 2027 are free on our site, with Scotland and Northern Ireland too.",
    "threads_link": "https://www.tchworks.co.uk/guides/uk-bank-holidays-2027-annual-leave-planner/?src=threads",
    "instagram_last_line": "www.tchworks.co.uk/guides"
+  },
+  {
+   "id": "p24-cv-no-score",
+   "status": "go",
+   "day": "2027-01-04",
+   "time": "12:10",
+   "picture": "https://www.tchworks.co.uk/social/p24-cv-no-score.jpg",
+   "caption": "Employers’ software is not all set up the same way, so a mark out of 100 from us would be a guess. A line you can fix is more use. Paste your CV in and see which ones, and why. Free, no sign-up.",
+   "threads_link": "https://www.tchworks.co.uk/free/cv-check/?src=threads",
+   "instagram_last_line": "www.tchworks.co.uk/free/cv-check"
   },
   {
    "id": "p15-drew-your-hair",
@@ -112,6 +152,26 @@
    "instagram_last_line": "www.tchworks.co.uk"
   },
   {
+   "id": "p25-late-rate",
+   "status": "go",
+   "day": "2027-01-05",
+   "time": "12:10",
+   "picture": "https://www.tchworks.co.uk/social/p25-late-rate.jpg",
+   "caption": "If another business’s invoice goes overdue between January and June 2027, the late payment rate is 12% a year, plus a fixed £40, £70 or £100. If your contract sets its own rate, use that one. Work yours out to the penny. Free.",
+   "threads_link": "https://www.tchworks.co.uk/free/late-payment-interest-calculator/?src=threads",
+   "instagram_last_line": "www.tchworks.co.uk/free/late-payment-interest-calculator"
+  },
+  {
+   "id": "p26-cv-birthday",
+   "status": "go",
+   "day": "2027-01-05",
+   "time": "12:10",
+   "picture": "https://www.tchworks.co.uk/social/p26-cv-birthday.jpg",
+   "caption": "Leave off your age and whether you are married. Put a phone number and email at the top, and your newest job first. Our free checker looks for all of that. Nothing you paste is sent to us or saved.",
+   "threads_link": "https://www.tchworks.co.uk/free/cv-check/?src=threads",
+   "instagram_last_line": "www.tchworks.co.uk/free/cv-check"
+  },
+  {
    "id": "p16-swipe-right",
    "status": "waiting",
    "day": "2027-01-06",
@@ -120,6 +180,26 @@
    "caption": "Inside it says: You know the one. With the fish. £4.99 with UK delivery, and you can change the words if there was no fish.",
    "threads_link": "https://www.tchworks.co.uk/cards/d/valentines-12/?src=threads",
    "instagram_last_line": "www.tchworks.co.uk"
+  },
+  {
+   "id": "p27-where-money",
+   "status": "go",
+   "day": "2027-01-06",
+   "time": "12:10",
+   "picture": "https://www.tchworks.co.uk/social/p27-where-money.jpg",
+   "caption": "Short, clear and no apologising. Put the number, the amount, the date and how to pay in the first few lines. Fill in yours, copy the words and send it. Free, and nothing you type leaves the page.",
+   "threads_link": "https://www.tchworks.co.uk/free/overdue-invoice-reminder/?src=threads",
+   "instagram_last_line": "www.tchworks.co.uk/free/overdue-invoice-reminder"
+  },
+  {
+   "id": "p28-cv-two-minutes",
+   "status": "go",
+   "day": "2027-01-06",
+   "time": "12:10",
+   "picture": "https://www.tchworks.co.uk/social/p28-cv-two-minutes.jpg",
+   "caption": "A test for every line on your CV. There are seven more questions like it on our free checker page, under the tool that shows which lines to fix. No sign-up, and nothing you paste is saved.",
+   "threads_link": "https://www.tchworks.co.uk/free/cv-check/?src=threads",
+   "instagram_last_line": "www.tchworks.co.uk/free/cv-check"
   },
   {
    "id": "p17-throne",
